@@ -63,10 +63,10 @@ const Contact = () => {
     };
 
     return (
-        <div id="contact" className="bg-background-secondary pt-20 pb-20">
+        <div id="contact" className="bg-background-primary pt-20 pb-20">
             <div className="flex flex-col items-center text-center px-3 text-white">
                 <h3 className="text-4xl md:text-6xl font-primary font-bold mb-4">¿Buscás algo más personalizado?</h3>
-                <p className="text-xl lg:text-2xl md:text-xl font-secondary opacity-90">Estamos acá para hacer realidad tus <span className="text-color-secondary font-bold">momentos&nbsp;especiales</span>.</p>
+                <p className="text-xl lg:text-2xl md:text-xl font-secondary opacity-90">Estamos acá para hacer realidad tus <span className="text-color-primary font-bold">momentos&nbsp;especiales</span>.</p>
             </div>
 
             <div className="mt-10 md:mt-10 lg:mt-20 max-w-5xl mx-auto">

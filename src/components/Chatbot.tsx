@@ -134,7 +134,7 @@ export default function Chatbot() {
         <>
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-color-secondary hover:bg-color-secondary-hover text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center group"
+                className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-color-primary hover:bg-color-primary-hover text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center group"
                 aria-label="Abrir chatbot"
             >
                 {isOpen ? (
