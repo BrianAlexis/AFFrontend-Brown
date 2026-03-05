@@ -23,7 +23,7 @@ const Header = () => {
     };
 
     return (
-        <header className="w-full sticky top-0 z-50 px-6 py-3 bg-color-primary">
+        <header className="w-full sticky top-0 z-50 px-6 py-3 bg-color-secondary">
             <div className="flex items-center justify-between">
                 <Link href={`/`}>
                     <Image
